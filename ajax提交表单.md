@@ -5,4 +5,4 @@
 #### 为了防止无限自动提交，需要`return false`
 #### 例如
 #### `<form action ='' method = 'post' id='myForm' onsubmit="return false"> </form>`
-#### `<script> $('#myForm').submit(function{//do ajax}); <script/>`
+#### `<script> $('#myForm').submit(function{//do ajax return false;}); <script/>`
